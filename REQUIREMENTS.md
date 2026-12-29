@@ -1,6 +1,6 @@
 # PictureMee: requirements (v3, as built on 29 December 2026)
 
-A team draw-and-guess party game for phones, to be hosted on netlify.app. Players may be in one room or remote. All art and words are original. The name PictureMee has not been checked for trademark conflicts.
+A team draw-and-guess party game for phones, hosted at picturemee.netlify.app. Players may be in one room or remote. All art and words are original. The name PictureMee has not been checked for trademark conflicts.
 
 Look, screens and architecture are in [DESIGN.md](DESIGN.md).
 
@@ -84,6 +84,7 @@ Look, screens and architecture are in [DESIGN.md](DESIGN.md).
 | Runs on localhost | Done |
 | Automated tests | 18 passing |
 | Play test on real phones, several players | Not confirmed |
+| Publishing | Netlify builds from GitHub, see [SETUP.md](SETUP.md) |
 | Netlify draft deploy | Done: sign-in, saving and live drawing checked from one computer |
 | Netlify live (production) deploy | Done, at picturemee.netlify.app; public; sign-in, invite, live drawing and sign-back-in checked from one computer |
 
