@@ -49,12 +49,11 @@ Netlify Server is in early access and uses credits while it runs. `--prod` publi
 
 ## Pipeline
 
-Every push to `main` runs the tests on GitHub and, if they pass, deploys to
-https://picturemee.netlify.app (`.github/workflows/deploy.yml`). Pull requests only run the tests.
+Netlify builds from this GitHub repository. Each push to `main` runs `npm test` on Netlify and, if the
+tests pass, deploys to https://picturemee.netlify.app. No Netlify token is stored in GitHub.
+GitHub Actions also runs the tests on pushes and pull requests (`.github/workflows/test.yml`).
 
-The deploy step needs a repository secret called `NETLIFY_AUTH_TOKEN`. Create a token in Netlify under
-User settings, Applications, Personal access tokens, then add it in GitHub under the repository's
-Settings, Secrets and variables, Actions. Each live deploy uses Netlify credits.
+Each live deploy uses Netlify credits and restarts the game server.
 
 ## Licence
 
