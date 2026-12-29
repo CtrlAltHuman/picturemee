@@ -1,0 +1,9 @@
+# theme|category|level (P person/place/animal, O object, A action, D difficult; 1 easy to 3 hard)
+@food|O|2
+gooseberry raspberry blueberry blackberry cranberry mulberry custardapple muskmelon tangerine clementine grapefruit olive lychee durian pea bean lentil chickpea soybean mustard cocoa syrup ghee cream custard jelly milkshake smoothie lemonade soda cola cider espresso latte cappuccino porridge cereal oatmeal toast bun loaf baguette roll croissant scone tart pastry quiche crumble strudel cupcake trifle mousse praline truffle fudge toffee lollipop bubblegum marshmallow candyfloss icing sprinkle wafer cracker crisp nachos taco enchilada quesadilla ramen udon sashimi tempura dimsum springroll wonton noodle macaroni spaghetti penne pizza calzone focaccia jalebi gulabjamun modak ladoo dhokla golgappa vadapav pavbhaji kheer
+@party|O|2
+goodybag photobooth cocktail mocktail dessert centrepiece garland lights fireworks sparkler noisemaker blower kazoo
+@everyday|P|2
+baker jeweller pharmacist locksmith beekeeper shepherd lumberjack glassblower clockmaker shoemaker dressmaker florist fishmonger butcher barista bartender sommelier bellboy doorman chauffeur messenger cashier professor coach referee journalist photographer cameraman director designer decorator illustrator gamer podcaster announcer newsreader weatherman captain cadet commando marine navigator aviator explorer inventor tourist passenger pedestrian twin triplet toddler infant teenager
+@everyday|P|2
+attic basement cellar porch veranda patio terrace courtyard driveway corridor hallway lobby pantry study campsite cabin chalet villa mansion bungalow penthouse gallery salon spa gym pool rink court alley avenue boulevard street lane pavement junction tollbooth checkpoint terminal junkyard scrapyard quarry mine plantation vineyard ranch dairy greenhouse lawn hedge ridge summit peak slope ravine gorge crater geyser stream brook creek rapids lake gulf bay cape shore coast pier jetty dock

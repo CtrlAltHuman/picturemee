@@ -1,0 +1,73 @@
+# theme|category|level — global themes. Every word should be something you can sketch or act out on paper.
+@hollywood|O|1
+camera popcorn ticket screen star trophy microphone clapperboard spotlight poster limousine sunglasses
+@hollywood|P|1
+actor director cowboy pirate superhero villain princess alien robot mermaid
+@hollywood|P|2
+paparazzi stuntman gorilla mummy vampire zombie godzilla dracula frankenstein tarzan cinderella pinocchio dinosaur shark
+@hollywood|A|2
+acting kissing fighting chasing exploding posing signing
+@hollywood|D|3
+blockbuster redcarpet audition subtitles trailer stuntdouble greenscreen
+@starwars|O|1
+lightsaber rocket planet star helmet robot cape mask
+@starwars|O|2
+droid blaster hologram starship spaceship cockpit deathstar podracer landspeeder hyperdrive
+@starwars|P|1
+yoda vader chewbacca ewok princess pilot
+@starwars|P|2
+stormtrooper jedi wookiee leia luke jabba emperor bountyhunter mandalorian grogu tatooine
+@starwars|A|2
+dueling flying levitating escaping meditating
+@starwars|D|3
+sith padawan cantina carbonite trooper rebellion
+@halloween|O|1
+pumpkin candle candy broom bat moon mask web bone skull
+@halloween|O|2
+cauldron coffin tombstone lantern potion fangs scarecrow cobweb pitchfork hat
+@halloween|P|1
+ghost witch monster cat spider owl wizard
+@halloween|P|2
+vampire zombie mummy skeleton werewolf goblin graveyard hauntedhouse reaper
+@halloween|A|2
+trickortreat carving screaming haunting creeping
+@space|O|1
+sun moon star rocket planet comet satellite telescope flag helmet
+@space|O|2
+spacesuit meteor asteroid rover shuttle capsule antenna observatory saturn crater
+@space|P|1
+astronaut alien earth mars
+@space|P|2
+jupiter milkyway galaxy spacestation launchpad
+@space|A|2
+floating launching landing orbiting moonwalk
+@space|D|3
+eclipse blackhole constellation gravity universe countdown
+@music|O|1
+drum guitar piano flute bell microphone headphones radio violin trumpet
+@music|O|2
+saxophone harp accordion xylophone tambourine banjo cello trombone harmonica bagpipe ukulele maracas speaker jukebox turntable vinyl metronome
+@music|P|1
+singer dancer drummer
+@music|P|2
+conductor pianist violinist guitarist orchestra band choir
+@music|A|1
+sing dance clap whistle
+@music|A|2
+drumming strumming yodelling headbanging
+@music|D|3
+concert opera karaoke lullaby melody rhythm
+@sports|O|1
+ball bat racket net goal medal trophy whistle skate helmet
+@sports|O|2
+shuttlecock dartboard surfboard skateboard snowboard dumbbell barbell javelin hurdle treadmill stopwatch podium torch trampoline puck
+@sports|P|1
+boxer swimmer runner cyclist golfer skier
+@sports|P|2
+gymnast wrestler jockey archer surfer referee weightlifter goalkeeper
+@sports|A|1
+run jump swim kick throw catch climb ride
+@sports|A|2
+boxing fencing rowing bowling surfing skiing skating diving archery sprinting
+@sports|D|3
+marathon relay tugofwar highjump polevault snorkeling paragliding rafting

@@ -1,0 +1,60 @@
+name: Test and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+  deploy:
+    needs: test
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: f01da0d0-f707-442e-a745-e3a3b03ef835
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Deploy to Netlify
+        run: |
+          if [ -z "$NETLIFY_AUTH_TOKEN" ]; then
+            echo "::warning::NETLIFY_AUTH_TOKEN secret is not set, so nothing was deployed."
+            exit 0
+          fi
+          set -o pipefail
+          npx -y netlify-cli@27.33.0 deploy --prod --message "$GITHUB_SHA" | tee deploy.log
+          grep -q "and a server" deploy.log || { echo "::error::The game server was not included in the deploy."; exit 1; }
+      - name: Check the live game server answers
+        if: env.NETLIFY_AUTH_TOKEN != ''
+        run: |
+          node --input-type=module -e "
+          import WebSocket from 'ws';
+          const ws = new WebSocket('wss://picturemee.netlify.app/ws');
+          ws.on('open', () => process.exit(0));
+          ws.on('error', (e) => { console.error(e.message); process.exit(1); });
+          setTimeout(() => process.exit(1), 30000);
+          "

@@ -1,0 +1,97 @@
+# theme|category|level (P person/place/animal, O object, A action, D difficult; 1 easy to 3 hard)
+@christmas|O|1
+tree star bell candle gift sock stocking sleigh snowman wreath candy cane cake cookie ribbon bow light bauble angel card chimney fireplace snowflake drum
+@christmas|O|2
+tinsel holly mistletoe ornament garland lantern pudding gingerbread nutcracker manger cracker eggnog sled mitten scarf turkey snowglobe
+@christmas|P|1
+santa elf reindeer penguin shepherd church
+@christmas|P|2
+rudolph workshop bethlehem caroler choir grinch scrooge northpole
+@christmas|A|2
+decorating wrapping caroling unwrapping sledding baking
+@diwali|O|1
+diya lamp candle sweet firework sparkler rocket flower gift candle coin lantern
+@diwali|O|2
+rangoli toran thali laddoo barfi jalebi kalash marigold incense bangle anar chakri garland kheer mithai agarbatti kurta saree lehenga bindi mehndi conch
+@diwali|P|2
+lakshmi ganesha rama sita hanuman ravana temple ayodhya
+@diwali|A|2
+praying cleaning
+@football|O|1
+ball goal net whistle boot flag jersey trophy medal glove pitch bench
+@football|O|2
+scoreboard stadium shinpad cleats armband cone turf floodlight crossbar goalpost
+@football|P|1
+goalkeeper referee coach fan captain striker
+@football|P|2
+defender midfielder linesman winger substitute commentator mascot
+@football|A|1
+kick pass run jump
+@football|A|2
+tackle dribble header celebrate dive foul
+@football|D|3
+penalty corner freekick hattrick volley kickoff
+@cricket|O|1
+bat ball cap helmet pad trophy
+@cricket|O|2
+stumps wicket bails crease gloves sightscreen pavilion
+@cricket|P|1
+bowler batsman umpire fielder
+@cricket|P|2
+wicketkeeper twelfthman opener spinner
+@cricket|D|3
+yorker googly bouncer sixer runout stumping
+@hollywood|O|1
+camera microphone poster ticket popcorn screen
+@hollywood|O|2
+clapperboard spotlight costume reel megaphone trophy sunglasses
+@hollywood|P|1
+hero heroine villain dancer singer cinema
+@hollywood|P|2
+director stuntman choreographer composer comedian paparazzi audience
+@hollywood|A|2
+romancing singing acting fighting proposing
+@hollywood|D|3
+blockbuster audition
+@seasons|O|1
+sun cloud rain snow leaf umbrella kite rainbow icicle puddle flower icecream
+@seasons|O|2
+raincoat gumboots sunscreen sandals sweater heater fan cooler blizzard monsoon hailstone frost thermometer windmill harvest hay haystack pumpkin
+@seasons|P|1
+beach mountain garden farm park orchard
+@seasons|A|2
+sunbathing raking planting shivering sweating melting blooming freezing picnicking
+@seasons|D|3
+summer autumn winter heatwave
+@countries|P|1
+india china japan egypt france italy spain brazil canada mexico russia australia england america africa
+@countries|P|2
+nepal bhutan pakistan bangladesh srilanka maldives thailand vietnam korea indonesia malaysia singapore philippines turkey greece germany sweden norway finland iceland ireland scotland wales portugal switzerland austria poland ukraine holland belgium denmark argentina chile peru colombia cuba jamaica kenya nigeria morocco ethiopia ghana iran iraq israel jordan qatar dubai oman kuwait afghanistan myanmar cambodia mongolia
+@countries|P|3
+laos uzbekistan kazakhstan armenia georgia croatia serbia romania bulgaria hungary czechia slovakia slovenia estonia latvia lithuania belarus moldova albania cyprus malta monaco andorra luxembourg liechtenstein venezuela ecuador bolivia paraguay uruguay guyana suriname panama nicaragua honduras guatemala belize haiti bahamas barbados tunisia algeria libya sudan chad niger mali senegal gambia guinea liberia cameroon gabon congo angola zambia zimbabwe botswana namibia mozambique malawi tanzania uganda rwanda burundi somalia djibouti eritrea madagascar mauritius seychelles fiji samoa tonga yemen syria lebanon bahrain
+@countries|P|2
+london paris tokyo rome delhi kolkata chennai sydney moscow cairo venice pyramid sphinx colosseum everest sahara amazon nile ganges himalayas
+@countries|O|2
+passport map globe suitcase compass visa currency flag postcard
+@countries|D|3
+border equator
+@food|O|1
+apple banana mango orange grapes pear cherry lemon melon watermelon pineapple strawberry coconut carrot potato tomato onion corn peas bread egg milk cheese butter rice pizza burger pasta soup salad cake pie donut candy chocolate honey juice tea coffee sandwich noodles fries popcorn pancake waffle biscuit muffin
+@food|O|2
+papaya guava litchi pomegranate kiwi fig date plum peach apricot avocado broccoli cauliflower cabbage spinach lettuce cucumber pumpkin brinjal okra radish beetroot garlic ginger chilli capsicum mushroom turnip yam zucchini celery samosa pakora dosa idli vada chapati naan paratha puri dal curry paneer biryani pulao chutney pickle papad lassi falooda kulfi rasgulla halwa sushi taco burrito dumpling croissant bagel pretzel lasagna omelette kebab sausage bacon yoghurt jam ketchup mayonnaise mustard pepper salt sugar flour oil vinegar cinnamon cardamom clove saffron turmeric cumin almond cashew walnut peanut pistachio raisin
+@food|O|3
+asparagus artichoke jackfruit dragonfruit starfruit custard meringue risotto ravioli gnocchi falafel hummus pesto tiramisu souffle brownie macaroon marzipan caramel nougat
+@food|A|2
+chopping peeling frying boiling roasting grilling kneading stirring whisking pouring tasting chewing swallowing sipping dipping slicing grating blending
+@food|D|3
+breakfast lunch dinner feast buffet
+@animals|P|1
+dog cat cow pig hen goat sheep horse fish frog bird lion tiger bear monkey elephant giraffe zebra snake mouse rat rabbit deer fox wolf camel donkey owl bee ant spider butterfly snail turtle crab shark whale dolphin octopus penguin parrot peacock crow swan eagle bat panda koala kangaroo
+@animals|P|2
+crocodile alligator hippo rhino cheetah leopard jaguar panther hyena gorilla chimpanzee baboon lemur sloth otter beaver squirrel chipmunk hedgehog porcupine skunk raccoon badger mole ferret hamster moose elk bison buffalo yak llama alpaca antelope gazelle mongoose meerkat walrus seal jellyfish starfish seahorse lobster shrimp squid oyster clam stingray swordfish salmon goldfish toad lizard gecko chameleon iguana tortoise cobra python ostrich emu flamingo pelican stork heron crane vulture hawk falcon kingfisher woodpecker sparrow pigeon dove cuckoo myna toucan hummingbird seagull rooster turkey peahen puppy kitten calf foal lamb cub chick tadpole caterpillar cocoon moth wasp beetle ladybug dragonfly grasshopper cricket mosquito fly cockroach termite scorpion centipede earthworm leech slug
+@animals|P|3
+platypus armadillo anteater aardvark wombat warthog orangutan gibbon manatee piranha barracuda eel salamander kiwi puffin albatross quail partridge pheasant
+@animals|O|2
+nest cage kennel hive web burrow den aquarium stable saddle leash collar feather paw claw tusk horn antler beak fin tail mane hoof whisker shell
+@animals|A|2
+barking meowing roaring hissing galloping hopping crawling slithering flying swimming pecking hunting grazing hatching migrating hibernating
