@@ -46,7 +46,7 @@ jobs:
             exit 0
           fi
           set -o pipefail
-          npx -y netlify-cli@27.33.0 deploy --prod --message "$GITHUB_SHA" | tee deploy.log
+          npx -y netlify-cli@27.33.0 deploy --prod --message "$GITHUB_SHA" 2>&1 | tee deploy.log
           grep -q "and a server" deploy.log || { echo "::error::The game server was not included in the deploy."; exit 1; }
       - name: Check the live game server answers
         if: env.NETLIFY_AUTH_TOKEN != ''
